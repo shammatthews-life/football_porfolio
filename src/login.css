@@ -1,0 +1,87 @@
+/* Container for login page */
+.login-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+    padding-top: 100px;
+    background-color: #121212;
+    color: #e0e0e0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Heading */
+.login-page h2 {
+    color: #39ff14; /* ghost green */
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+}
+
+/* Input fields */
+.login-page input {
+    width: 300px;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 2px solid #39ff14;
+    border-radius: 8px;
+    background-color: #1b1b1b;
+    color: #e0e0e0;
+    font-size: 1rem;
+    transition: border 0.2s, box-shadow 0.2s;
+}
+
+.login-page input::placeholder {
+    color: #39ff14aa;
+}
+
+.login-page input:focus {
+    outline: none;
+    border-color: #39ff14;
+    box-shadow: 0 0 10px #39ff14;
+}
+
+/* Login button */
+.login-page button {
+    width: 300px;
+    padding: 12px;
+    background-color: #39ff14;
+    border: none;
+    border-radius: 8px;
+    color: #121212;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.login-page button:hover {
+    background-color: #2ecc71;
+    transform: translateY(-2px);
+}
+
+/* Message below inputs */
+.login-page p {
+    margin-top: 15px;
+    font-weight: 500;
+}
+
+/* Success message container */
+.login-page .success-box {
+    margin-top: 25px;
+    padding: 15px 20px;
+    background-color: #1b1b1b;
+    border: 2px solid #39ff14;
+    border-radius: 10px;
+    width: 320px;
+    text-align: center;
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 400px) {
+    .login-page input,
+    .login-page button,
+    .login-page .success-box {
+        width: 90%;
+    }
+}

@@ -1,0 +1,13 @@
+.nav-btn{
+    text-decoration: none;
+    color: white;
+    background-color: #1b1b1b;
+    width: 100vw;
+    padding-left: 40px;
+}
+.navbar{
+    background-color: #1b1b1b;
+}
+.login{
+    padding-left: 70vw;
+}
